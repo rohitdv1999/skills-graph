@@ -1,0 +1,12 @@
+[
+  {"id": "cand-001", "name": "Maya Okafor", "headline": "Data engineer, streaming and warehouses",
+   "skills": [["Python", 6, "2026-05-01"], ["Apache Kafka", 4, "2026-04-15"], ["SQL", 7, "2026-05-01"], ["Apache Spark", 3, "2025-11-01"], ["Amazon Web Services", 3, "2026-03-01"], ["Apache Airflow", 3, "2026-02-01"], ["Docker", 4, "2025-09-01"], ["PostgreSQL", 5, "2026-04-01"], ["Pandas", 5, "2026-01-01"], ["Data Modeling", 4, "2025-12-01"], ["Git", 7, "2026-05-01"]]},
+  {"id": "cand-002", "name": "Liam Hartmann", "headline": "Platform and reliability engineer",
+   "skills": [["Docker", 6, "2026-05-01"], ["Kubernetes", 4, "2026-05-01"], ["Linux", 9, "2026-05-01"], ["Terraform", 3, "2024-06-01"], ["Bash", 8, "2026-04-01"], ["Prometheus", 3, "2025-10-01"], ["Grafana", 3, "2025-10-01"], ["Jenkins", 5, "2022-03-01"], ["Amazon Web Services", 5, "2026-02-01"], ["Git", 8, "2026-05-01"], ["Go", 2, "2024-01-01"]]},
+  {"id": "cand-003", "name": "Priya Raman", "headline": "Machine learning engineer",
+   "skills": [["Python", 7, "2026-05-01"], ["PyTorch", 4, "2026-04-01"], ["Machine Learning", 6, "2026-05-01"], ["Deep Learning", 4, "2026-03-01"], ["Natural Language Processing", 3, "2025-08-01"], ["Transformers", 2, "2025-08-01"], ["scikit-learn", 5, "2024-09-01"], ["Pandas", 6, "2026-01-01"], ["Docker", 2, "2025-05-01"], ["MLflow", 2, "2025-02-01"], ["Statistics", 5, "2026-01-01"]]},
+  {"id": "cand-004", "name": "Diego Alvarez", "headline": "Full-stack web developer",
+   "skills": [["JavaScript", 8, "2026-05-01"], ["TypeScript", 4, "2026-05-01"], ["React", 5, "2026-05-01"], ["Node.js", 5, "2026-03-01"], ["HTML", 8, "2026-05-01"], ["CSS", 8, "2026-05-01"], ["PostgreSQL", 3, "2025-06-01"], ["Redux", 3, "2024-01-01"], ["Jest", 3, "2025-12-01"], ["Docker", 2, "2025-01-01"], ["Git", 7, "2026-05-01"]]},
+  {"id": "cand-005", "name": "Noor Haddad", "headline": "Backend engineer moving into graph and LLM work",
+   "skills": [["Java", 8, "2023-06-01"], ["Spring Boot", 6, "2023-06-01"], ["Python", 3, "2026-05-01"], ["Neo4j", 2, "2026-03-01"], ["Cypher", 2, "2026-03-01"], ["PostgreSQL", 6, "2025-10-01"], ["REST APIs", 7, "2026-01-01"], ["Microservices", 5, "2024-09-01"], ["Redis", 3, "2024-02-01"], ["Large Language Models", 1, "2026-04-01"], ["Prompt Engineering", 1, "2026-04-01"], ["FastAPI", 1, "2026-02-01"]]}
+]
